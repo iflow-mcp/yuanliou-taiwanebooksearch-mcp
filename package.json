@@ -1,10 +1,10 @@
 {
-  "name": "@louis383/tw-book-search-mcp",
+  "name": "@iflow-mcp/yuanliou-taiwanebooksearch-mcp",
   "version": "0.1.0",
   "description": "MCP Server for searching and comparing ebook prices across TW bookstores",
   "type": "module",
   "bin": {
-    "tw-book-search-mcp": "dist/index.js"
+    "iflow-mcp_yuanliou-taiwanebooksearch-mcp": "dist/index.js"
   },
   "publishConfig": {
     "access": "public"
